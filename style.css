@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: "SN Pro", sans-serif;
+    gap: 60px;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.tabela {
+    width: 70%;
+    height: 248px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px #0000002c;
+}
+
+.header {
+    background-color: rgb(0, 158, 158);
+    padding: 10px;
+    border-radius: 10px 10px 0px 0px;
+    color: #fff;
+}
+
+.linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+.celula {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #00000027;
+    width: 50%;
+    height: 100%;
+}
+
+.cel {
+    border: none;
+}
+
+.celu {
+    border-radius: 0px 0px 0px 10px;
+}
+
+.celul {
+    border-radius: 0px 0px 10px 0px;
+}
